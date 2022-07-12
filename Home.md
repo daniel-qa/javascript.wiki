@@ -1,1 +1,3 @@
-Welcome to the javascript wiki!
+# 練手
+
+https://www.w3schools.com/js/tryit.asp?filename=tryjs_myfirst
