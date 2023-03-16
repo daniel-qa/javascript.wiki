@@ -28,4 +28,5 @@ url.searchParams.get('name'); //回傳 jason
 ```
 
 * 練習
+
 https://www.w3schools.com/js/tryit.asp?filename=tryjs_comments1
