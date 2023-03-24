@@ -2,6 +2,8 @@
 
 callback ==> 就是指把 function 當成參數的意思
 
+也就是 callback 代表的是 function 
+
 * 範例
 ```
 // 為了確保先執行 funcA 再執行 funcB
