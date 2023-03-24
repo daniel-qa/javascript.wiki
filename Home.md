@@ -1,5 +1,6 @@
 
 
+[callback function]()
 
 ### URL.searchParams.get() 抓取網址中GET參數
 
