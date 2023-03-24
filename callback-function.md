@@ -1,10 +1,8 @@
+* Callback function
 
+callback ==> 就是指把 function 當成參數的意思
 
-
-
-
-
-
+* 範例
 ```
 // 為了確保先執行 funcA 再執行 funcB
 // 我們在 funcA 加上 callback 參數
