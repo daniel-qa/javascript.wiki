@@ -1,4 +1,4 @@
-* [function]()
+* [function](https://github.com/daniel-qa/javascript/wiki/function)
 
 * [callback function](https://github.com/daniel-qa/javascript/wiki/callback-function)
 
