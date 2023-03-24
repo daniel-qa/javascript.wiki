@@ -27,4 +27,20 @@ doSomething(123);
 
 })(123);
 
-``
+```
+
+* 範例
+
+```
+
+for( var i = 0; i < 5; i++ ) {
+
+  (function(x){
+    // 將原本的 1000 改成 1000 * x
+    window.setTimeout(function() {
+      console.log(x);
+    }, 1000 * x);
+  })(i);
+
+}
+```
