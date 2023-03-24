@@ -1,6 +1,6 @@
 
 
-[callback function]()
+* [callback function](https://github.com/daniel-qa/javascript/wiki/callback-function)
 
 ### URL.searchParams.get() 抓取網址中GET參數
 
