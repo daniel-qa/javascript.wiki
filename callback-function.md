@@ -2,7 +2,7 @@
 
 callback ==> 就是指把 function 當成參數的意思
 
-也就是 callback 代表的是 function 
+也就是function 的參數中， callback 代表的是另一隻 function 
 
 * 範例
 ```
