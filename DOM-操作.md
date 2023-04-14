@@ -26,4 +26,6 @@ document.getElementsByClassName("test")[0];
 ```
 element.style.display ='block';
 element.style.display ='none';
+
+document.getElementById("main").getElementsByClassName("test").style.display ='block';
 ```
