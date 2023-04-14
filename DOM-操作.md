@@ -17,3 +17,7 @@ document.getElementsByClassName("red test");
 ```
 document.getElementById("main").getElementsByClassName("test");
 ```
+* 獲取類為“test”的第一個元素，或者undefined如果沒有匹配的元素：
+```
+document.getElementsByClassName("test")[0];
+```
