@@ -21,3 +21,9 @@ document.getElementById("main").getElementsByClassName("test");
 ```
 document.getElementsByClassName("test")[0];
 ```
+
+* 設定 display
+```
+element.style.display ='block';
+element.style.display ='none';
+```
