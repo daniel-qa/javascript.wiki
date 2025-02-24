@@ -87,3 +87,26 @@ function writeFile(callback) { //callback，表示这个参数不是一个普通
 var c = 0
 writeFile(f) // 函数f作为一个参数传进writeFile函数
 ```
+
+
+* **範例 4** 
+
+匿名回调函数
+
+```
+var fs = require("fs");
+ 
+function writeFile(callback) { 
+    fs.writeFile('input.txt', '我是通过fs.writeFile 写入文件的内容', function (err) {
+        if (!err) {
+            console.log("文件写入完毕!")
+            c = 1
+            callback(c) 
+        }
+    });
+}
+var c = 0
+writeFile(function (param) {
+    console.log(param)
+})
+```
