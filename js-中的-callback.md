@@ -29,3 +29,59 @@ f(c)
 ```
 
 **打印结果为0，因为程序运行到writeFile()这一行的时候，是一个比较耗时的IO操作，JS碰到这种操作并不会停在原地一直等待直到函数执行完毕，而是直接运行下一条代码（即f(c)），而此时 c = 1这一行代码其实并没有被执行到，所以打印出来的结果还是0 !，如果希望打印1，可以使用第二步的代码：**
+
+
+* **範例 2**
+
+```
+var fs = require("fs");
+var c
+ 
+function f(param) {
+    console.log(param)
+}
+ 
+function writeFile() { 
+    fs.writeFile('input.txt', 'fs.writeFile 写入文件的内容', function (err) {
+        if (!err) {
+            console.log("文件写入完成")
+            c = 1
+            f(c)
+        }
+    });
+}
+ 
+c = 0
+writeFile() 
+```
+
+**这样结果是对的，但是改成这样并不完美，因为这么做就相当于将f()写死在writeFile()里了**
+
+如果此处我想根据不同的场景调用不同的函数还要写几个不同的writeFile()，而他们之间的区别仅仅是最后调用的那个函数不同，这里就体现callback的作用了
+（**准确地说callback并不真的是Javascript里的关键字，只是大家都约定成俗把callback这个单词作为回调函数的默认选择**)。
+
+看下使用回调函数后的代码：
+
+* **範例 3** 
+
+回调函数写法
+
+```
+var fs = require("fs");
+ 
+function f(param) {
+    console.log(param)
+}
+ 
+function writeFile(callback) { //callback，表示这个参数不是一个普通变量，而是一个函数
+    fs.writeFile('input.txt', 'fs.writeFile 写入文件的内容', function (err) {
+        if (!err) {
+            console.log("文件写入完成")
+            c = 1
+            callback(c) // 因为我们传进来的函数名是f()，所以此行相当于调用一次f(c)
+        }
+    });
+}
+var c = 0
+writeFile(f) // 函数f作为一个参数传进writeFile函数
+```
