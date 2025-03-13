@@ -1,6 +1,6 @@
 https://ithelp.ithome.com.tw/articles/10192739
 
-
+## 定義函式的當下就呼叫執行
 
 那麼，假設我們希望在定義函式的當下就呼叫它：
 
